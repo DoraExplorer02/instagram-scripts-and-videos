@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "created": "2026-12-06T01:06:33",
+  "brief": {
+    "path": "outputs/briefs/2026-12-05_why-kodak-collapsed/research_brief.md",
+    "sha256": "512da321e8e76cbd8a2ec237a2bc33c533e9282e110935f44c71bd48f9357c20",
+    "status_at_proposal": "RESEARCHED",
+    "topic": "why Kodak collapsed",
+    "account": "personal-creator"
+  },
+  "proposal_selections": {
+    "angle": {
+      "kind": "brief",
+      "id": "A2",
+      "basis": "highest average evidence support among the brief's angles",
+      "reason": "",
+      "computed_top": "A2"
+    },
+    "approach": {
+      "ids": [
+        "investigative"
+      ],
+      "custom": null,
+      "basis": "chooser ranking for this angle, with a partner only if the two are a known pairing",
+      "reason": ""
+    },
+    "platform": {
+      "primary": "instagram-reels",
+      "also": []
+    },
+    "complexity": null,
+    "overrides": {},
+    "ideas": [],
+    "accepted_unapproved_brief": false
+  },
+  "decisions": []
+}

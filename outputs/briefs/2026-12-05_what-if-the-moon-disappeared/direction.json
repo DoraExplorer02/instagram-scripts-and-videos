@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "created": "2026-12-06T01:06:32",
+  "brief": {
+    "path": "outputs/briefs/2026-12-05_what-if-the-moon-disappeared/research_brief.md",
+    "sha256": "06809a88e66a0c4b43b2e6db38a5259239f94688f280264498faddf8d43d9375",
+    "status_at_proposal": "RESEARCHED",
+    "topic": "what if the moon disappeared",
+    "account": "ai-video"
+  },
+  "proposal_selections": {
+    "angle": {
+      "kind": "brief",
+      "id": "A2",
+      "basis": "assistant creative judgment (overrides the evidence ranking)",
+      "reason": "A3 is best supported but answers the title question 'what if the Moon disappeared' least directly; A2 (fast versus slow effects) answers it, and its weaker claims (C2, C3 tide sizes) can be shown as ranges, not single numbers",
+      "computed_top": "A3"
+    },
+    "approach": {
+      "ids": [
+        "motion-graphics-explainer",
+        "ai-cinematic-narrative"
+      ],
+      "custom": null,
+      "basis": "assistant creative judgment",
+      "reason": "diagram-led explainer for the two timelines, with a few labelled AI scene stills for the imagined premise (brief names this as the simplest version that works)"
+    },
+    "platform": {
+      "primary": "instagram-reels",
+      "also": []
+    },
+    "complexity": "minimal",
+    "overrides": {},
+    "ideas": [],
+    "accepted_unapproved_brief": false
+  },
+  "decisions": []
+}

@@ -1,0 +1,204 @@
+{
+  "id": "1VPfZ_XzisU",
+  "title": "The Bizarre Behavior of Rotating Bodies",
+  "channel": "Veritasium",
+  "uploader": "Veritasium",
+  "upload_date": "20190919",
+  "duration": 888,
+  "duration_string": "14:48",
+  "view_count": 14030271,
+  "like_count": 348865,
+  "comment_count": 19000,
+  "webpage_url": "https://www.youtube.com/watch?v=1VPfZ_XzisU",
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Introduction",
+      "end_time": 9
+    },
+    {
+      "start_time": 9,
+      "title": "The discovery",
+      "end_time": 98
+    },
+    {
+      "start_time": 98,
+      "title": "The physics of spinning",
+      "end_time": 232
+    },
+    {
+      "start_time": 232,
+      "title": "Stability in rotation",
+      "end_time": 333
+    },
+    {
+      "start_time": 333,
+      "title": "An intuitive explanation",
+      "end_time": 582
+    },
+    {
+      "start_time": 582,
+      "title": "Secret space mysteries",
+      "end_time": 655
+    },
+    {
+      "start_time": 655,
+      "title": "Energy dissipation",
+      "end_time": 836
+    },
+    {
+      "start_time": 836,
+      "title": "Conclusion and sponsor",
+      "end_time": 888
+    }
+  ],
+  "description": "Spinning objects have strange instabilities known as The Dzhanibekov Effect or Tennis Racket Theorem - this video offers an intuitive explanation.\nPart of this video was sponsored by LastPass, click here to find out more: https://ve42.co/LP\n\nReferences:\nProf. Terry Tao's Math Overflow Explanation: https://ve42.co/Tao\n\nThe Twisting Tennis Racket\nAshbaugh, M.S., Chicone, C.C. & Cushman, R.H. J Dyn Diff Equat (1991) 3: 67. https://doi.org/10.1007/BF01049489\n\nJanibekov’s effect and the laws of mechanics\nPetrov, A.G. & Volodin, S.E. Dokl. Phys. (2013) 58: 349. https://doi.org/10.1134/S1028335813080041\n\nTumbling Asteroids\nPrave et al. https://doi.org/10.1016/j.icarus.2004.07.021\n\nThe Exact Computation of the Free Rigid Body Motion and Its Use in Splitting Methods\nSIAM J. Sci. Comput., 30(4), 2084–2112\nE. Celledoni, F. Fassò, N. Säfström, and A. Zanna\nhttps://doi.org/10.1137/070704393\n\nAnimations by Ivy Tello and Isaac Frame\n\nSpecial thanks to people who discussed this video with me:\nAstronaut Don Pettit\nHenry Reich of MinutePhysics\nGrant Sanderson of 3blue1brown\nVert Dider (Russian YouTube channel)\n\nBelow is a further discussion by Henry Reich that I think helps summarize why axes 1 and 3 are generally stable while axis 2 is not:\n\nIn general, you might imagine that because the object can rotate in a bunch of different directions, the components of energy and momentum could be free to change while keeping the total momentum constant.\n\nHowever, in the case of axis 1, the kinetic energy is the highest possible for a given angular momentum, and in the case of axis 3, the kinetic energy is the lowest possible for a given angular momentum (which can be easily shown from conservation of energy and momentum equations, and is also fairly intuitive from the fact that kinetic energy is proportional to velocity squared, while momentum is proportional to velocity - so in the case of axis 1, the smaller masses will have to be spinning faster for a given momentum, and will thus have more energy, and vice versa for axis 3 where all the masses are spinning: the energy will be lowest). In fact, this is a strict inequality - if the energy is highest possible, there are no other possible combinations of momenta other than L2=L3=0, and vice versa for if the energy is the lowest possible.\n\nBecause of this, in the case of axis 1 the energy is so high that there simply aren't any other possible combinations of angular momentum components L1, L2 and L3 - the object would have to lose energy in order to spin differently. And in the case of axis 3, the energy is so low that there likewise is no way for the object to be rotating other than purely around axis 3 - it would have to gain energy. However, there's no such constraint for axis 2, since the energy is somewhere in between the min and max possible. This, together with the centrifugal effects, means that the components of momentum DO change.",
+  "transcript_source": "1VPfZ_XzisU.en.json3",
+  "captions_type": "creator-provided",
+  "storyboard": {
+    "tile_size": "320x180",
+    "grid": "3x3",
+    "grids": [
+      {
+        "file": "storyboard/grid000_0m00s.jpg",
+        "start_s": 0.0,
+        "end_s": 44.6,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid001_0m44s.jpg",
+        "start_s": 44.6,
+        "end_s": 89.3,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid002_1m29s.jpg",
+        "start_s": 89.3,
+        "end_s": 133.9,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid003_2m13s.jpg",
+        "start_s": 133.9,
+        "end_s": 178.6,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid004_2m58s.jpg",
+        "start_s": 178.6,
+        "end_s": 223.2,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid005_3m43s.jpg",
+        "start_s": 223.2,
+        "end_s": 267.9,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid006_4m27s.jpg",
+        "start_s": 267.9,
+        "end_s": 312.5,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid007_5m12s.jpg",
+        "start_s": 312.5,
+        "end_s": 357.2,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid008_5m57s.jpg",
+        "start_s": 357.2,
+        "end_s": 401.8,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid009_6m41s.jpg",
+        "start_s": 401.8,
+        "end_s": 446.5,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid010_7m26s.jpg",
+        "start_s": 446.5,
+        "end_s": 491.1,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid011_8m11s.jpg",
+        "start_s": 491.1,
+        "end_s": 535.8,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid012_8m55s.jpg",
+        "start_s": 535.8,
+        "end_s": 580.4,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid013_9m40s.jpg",
+        "start_s": 580.4,
+        "end_s": 625.1,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid014_10m25s.jpg",
+        "start_s": 625.1,
+        "end_s": 669.7,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid015_11m09s.jpg",
+        "start_s": 669.7,
+        "end_s": 714.4,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid016_11m54s.jpg",
+        "start_s": 714.4,
+        "end_s": 759.0,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid017_12m39s.jpg",
+        "start_s": 759.0,
+        "end_s": 803.7,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid018_13m23s.jpg",
+        "start_s": 803.7,
+        "end_s": 848.3,
+        "tiles": 9,
+        "seconds_per_tile": 4.96
+      },
+      {
+        "file": "storyboard/grid019_14m08s.jpg",
+        "start_s": 848.3,
+        "end_s": 888.0,
+        "tiles": 9,
+        "seconds_per_tile": 4.41
+      }
+    ]
+  }
+}

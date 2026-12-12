@@ -1,0 +1,293 @@
+{
+ "method": "16 kHz mono; 40 ms frames, 20 ms hop; F0 by autocorrelation (70-400 Hz, strength>0.45). Background music can contaminate F0 and loudness, so treat numbers as indicative, not exact.",
+ "first_audible_s": 0.12,
+ "first_pitched_voice_s": 0.14,
+ "voice_median_f0_hz": 134.5,
+ "pitch_spread_semitones_sd_overall": 6.16,
+ "pitch_range_semitones_p5_p95": [
+  -5.7,
+  15.7
+ ],
+ "loudness_range_db_p10_p90_when_active": 20.2,
+ "pause_count_ge_0.25s": 299,
+ "pause_count_ge_0.7s": 78,
+ "pauses_per_min": 16.0,
+ "longest_pauses": [
+  [
+   106.06,
+   3.62
+  ],
+  [
+   850.76,
+   3.2
+  ],
+  [
+   222.5,
+   3.04
+  ],
+  [
+   646.58,
+   2.94
+  ],
+  [
+   1109.72,
+   2.66
+  ],
+  [
+   329.48,
+   2.44
+  ],
+  [
+   565.48,
+   2.12
+  ],
+  [
+   810.66,
+   2.12
+  ]
+ ],
+ "median_level_in_pauses_db_relative_to_speech": -25.5,
+ "music_bed_hint": "pauses stay well above silence: something (music/ambience) plays under the voice",
+ "hook_first_10s": {
+  "from_s": 0,
+  "to_s": 10,
+  "median_f0_hz": 173.9,
+  "pitch_spread_semitones_sd": 8.03,
+  "loudness_median_db": -30.2,
+  "loudness_p90_minus_p10_db": 18.7,
+  "pauses_ge_0.25s": 1,
+  "pauses_ge_0.7s": 0
+ },
+ "segments_60s": [
+  {
+   "from_s": 0,
+   "to_s": 60,
+   "median_f0_hz": 144.1,
+   "pitch_spread_semitones_sd": 6.86,
+   "loudness_median_db": -25.8,
+   "loudness_p90_minus_p10_db": 19.5,
+   "pauses_ge_0.25s": 14,
+   "pauses_ge_0.7s": 1
+  },
+  {
+   "from_s": 60,
+   "to_s": 120,
+   "median_f0_hz": 134.5,
+   "pitch_spread_semitones_sd": 5.7,
+   "loudness_median_db": -23.9,
+   "loudness_p90_minus_p10_db": 19.2,
+   "pauses_ge_0.25s": 13,
+   "pauses_ge_0.7s": 4
+  },
+  {
+   "from_s": 120,
+   "to_s": 180,
+   "median_f0_hz": 135.6,
+   "pitch_spread_semitones_sd": 5.75,
+   "loudness_median_db": -24.0,
+   "loudness_p90_minus_p10_db": 19.7,
+   "pauses_ge_0.25s": 15,
+   "pauses_ge_0.7s": 4
+  },
+  {
+   "from_s": 180,
+   "to_s": 240,
+   "median_f0_hz": 129.0,
+   "pitch_spread_semitones_sd": 5.5,
+   "loudness_median_db": -25.6,
+   "loudness_p90_minus_p10_db": 20.4,
+   "pauses_ge_0.25s": 22,
+   "pauses_ge_0.7s": 4
+  },
+  {
+   "from_s": 240,
+   "to_s": 300,
+   "median_f0_hz": 140.4,
+   "pitch_spread_semitones_sd": 6.75,
+   "loudness_median_db": -25.8,
+   "loudness_p90_minus_p10_db": 19.7,
+   "pauses_ge_0.25s": 13,
+   "pauses_ge_0.7s": 3
+  },
+  {
+   "from_s": 300,
+   "to_s": 360,
+   "median_f0_hz": 124.0,
+   "pitch_spread_semitones_sd": 6.36,
+   "loudness_median_db": -24.4,
+   "loudness_p90_minus_p10_db": 20.3,
+   "pauses_ge_0.25s": 19,
+   "pauses_ge_0.7s": 2
+  },
+  {
+   "from_s": 360,
+   "to_s": 420,
+   "median_f0_hz": 134.5,
+   "pitch_spread_semitones_sd": 5.61,
+   "loudness_median_db": -24.7,
+   "loudness_p90_minus_p10_db": 20.3,
+   "pauses_ge_0.25s": 20,
+   "pauses_ge_0.7s": 5
+  },
+  {
+   "from_s": 420,
+   "to_s": 480,
+   "median_f0_hz": 129.0,
+   "pitch_spread_semitones_sd": 6.53,
+   "loudness_median_db": -25.0,
+   "loudness_p90_minus_p10_db": 19.7,
+   "pauses_ge_0.25s": 18,
+   "pauses_ge_0.7s": 6
+  },
+  {
+   "from_s": 480,
+   "to_s": 540,
+   "median_f0_hz": 131.1,
+   "pitch_spread_semitones_sd": 5.76,
+   "loudness_median_db": -25.4,
+   "loudness_p90_minus_p10_db": 19.7,
+   "pauses_ge_0.25s": 22,
+   "pauses_ge_0.7s": 3
+  },
+  {
+   "from_s": 540,
+   "to_s": 600,
+   "median_f0_hz": 136.8,
+   "pitch_spread_semitones_sd": 6.55,
+   "loudness_median_db": -25.6,
+   "loudness_p90_minus_p10_db": 19.7,
+   "pauses_ge_0.25s": 14,
+   "pauses_ge_0.7s": 5
+  },
+  {
+   "from_s": 600,
+   "to_s": 660,
+   "median_f0_hz": 133.3,
+   "pitch_spread_semitones_sd": 6.18,
+   "loudness_median_db": -24.8,
+   "loudness_p90_minus_p10_db": 19.3,
+   "pauses_ge_0.25s": 16,
+   "pauses_ge_0.7s": 6
+  },
+  {
+   "from_s": 660,
+   "to_s": 720,
+   "median_f0_hz": 130.1,
+   "pitch_spread_semitones_sd": 5.65,
+   "loudness_median_db": -23.7,
+   "loudness_p90_minus_p10_db": 20.6,
+   "pauses_ge_0.25s": 20,
+   "pauses_ge_0.7s": 7
+  },
+  {
+   "from_s": 720,
+   "to_s": 780,
+   "median_f0_hz": 139.1,
+   "pitch_spread_semitones_sd": 6.07,
+   "loudness_median_db": -23.7,
+   "loudness_p90_minus_p10_db": 20.2,
+   "pauses_ge_0.25s": 12,
+   "pauses_ge_0.7s": 3
+  },
+  {
+   "from_s": 780,
+   "to_s": 840,
+   "median_f0_hz": 131.1,
+   "pitch_spread_semitones_sd": 5.99,
+   "loudness_median_db": -24.7,
+   "loudness_p90_minus_p10_db": 20.4,
+   "pauses_ge_0.25s": 16,
+   "pauses_ge_0.7s": 5
+  },
+  {
+   "from_s": 840,
+   "to_s": 900,
+   "median_f0_hz": 125.0,
+   "pitch_spread_semitones_sd": 6.44,
+   "loudness_median_db": -25.1,
+   "loudness_p90_minus_p10_db": 19.8,
+   "pauses_ge_0.25s": 18,
+   "pauses_ge_0.7s": 3
+  },
+  {
+   "from_s": 900,
+   "to_s": 960,
+   "median_f0_hz": 131.1,
+   "pitch_spread_semitones_sd": 5.7,
+   "loudness_median_db": -24.2,
+   "loudness_p90_minus_p10_db": 19.9,
+   "pauses_ge_0.25s": 15,
+   "pauses_ge_0.7s": 6
+  },
+  {
+   "from_s": 960,
+   "to_s": 1020,
+   "median_f0_hz": 131.1,
+   "pitch_spread_semitones_sd": 5.77,
+   "loudness_median_db": -25.1,
+   "loudness_p90_minus_p10_db": 20.3,
+   "pauses_ge_0.25s": 11,
+   "pauses_ge_0.7s": 5
+  },
+  {
+   "from_s": 1020,
+   "to_s": 1080,
+   "median_f0_hz": 145.5,
+   "pitch_spread_semitones_sd": 6.21,
+   "loudness_median_db": -22.4,
+   "loudness_p90_minus_p10_db": 20.9,
+   "pauses_ge_0.25s": 7,
+   "pauses_ge_0.7s": 1
+  },
+  {
+   "from_s": 1080,
+   "to_s": 1120.0,
+   "median_f0_hz": 197.5,
+   "pitch_spread_semitones_sd": 5.72,
+   "loudness_median_db": -25.5,
+   "loudness_p90_minus_p10_db": 21.7,
+   "pauses_ge_0.25s": 14,
+   "pauses_ge_0.7s": 5
+  }
+ ],
+ "words_per_min_per_30s_window": [
+  208,
+  156,
+  208,
+  204,
+  212,
+  154,
+  186,
+  118,
+  214,
+  184,
+  158,
+  188,
+  186,
+  198,
+  194,
+  170,
+  176,
+  220,
+  170,
+  194,
+  156,
+  164,
+  196,
+  178,
+  128,
+  250,
+  148,
+  228,
+  184,
+  136,
+  180,
+  146,
+  238,
+  162,
+  194,
+  180,
+  148,
+  0
+ ]
+}

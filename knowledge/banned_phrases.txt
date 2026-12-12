@@ -1,0 +1,84 @@
+# Banned and watched phrases (DRAFT for review). Read by the scriptwriter and, later, a checker script.
+#
+# Format, one entry per line:   level | pattern | why
+#   level   ban   = rewrite it. A checker would fail the script on this.
+#           watch = keep only with a reason. A checker would warn.
+#   pattern a plain phrase (case-insensitive), or a regular expression when it starts with re:
+# Lines starting with # are comments. Edit freely. Nothing here is final until you approve it.
+
+# --- Generic openers and greetings (creator brief: no greetings, no generic intros) ---
+ban   | in today's fast-paced world | generic opener
+ban   | in this video | announces instead of starting
+ban   | welcome back | greeting
+ban   | hey guys | greeting
+ban   | hi everyone | greeting
+ban   | before we begin | throat-clearing
+ban   | let's dive in | filler
+ban   | let's dive into | filler
+ban   | let's unpack | filler
+ban   | buckle up | filler
+watch | have you ever wondered | stock hook; use only if the question is specific
+watch | did you know | stock hook
+watch | imagine a world where | stock hook
+watch | here's the thing | filler
+
+# --- Hype and clickbait (rules 4 and 8) ---
+ban   | you won't believe | clickbait
+ban   | will shock you | clickbait
+ban   | shocking truth | clickbait unless the video truly delivers it
+ban   | what happens next | clickbait unless paid off at once
+ban   | the truth they don't want you to know | clickbait and conspiracy framing
+ban   | mind-blowing | hype word
+ban   | game-changer | hype word
+ban   | game changer | hype word
+ban   | jaw-dropping | hype word
+watch | secret | only if something is genuinely hidden and the video reveals it
+watch | revolutionary | hype word; state what changed instead
+watch | incredible | hype word
+watch | insane | hype word
+watch | unbelievable | hype word
+watch | crazy | hype word
+
+# --- Engagement bait (rule 4) ---
+ban   | follow for more | engagement ask
+ban   | like and subscribe | engagement ask
+ban   | tag a friend | engagement bait
+ban   | share this with someone who | engagement bait
+ban   | comment below | engagement ask
+ban   | only the first 100 | fake exclusivity
+watch | part 2 | a genuine multi-part series is fine; the violation is withholding an answer purely to force a sequel (rule 4)
+watch | stay till the end | retention bait; only if the end truly pays off
+watch | wait for it | retention bait
+
+# --- Unsourced authority (rule 2; card ETH-04) ---
+ban   | studies show | name the study and source it, or cut it
+ban   | research shows | name the research and source it, or cut it
+ban   | scientists say | name who, and source it, or cut it
+ban   | experts say | name who, and source it, or cut it
+ban   | according to experts | name who, and source it, or cut it
+watch | everyone knows | unsupported
+watch | it is a proven fact | check the claim is proven and sourced
+
+# --- Motivational filler (creator brief: no artificial motivational language) ---
+ban   | believe in yourself | motivational filler
+ban   | you've got this | motivational filler
+ban   | unlock your potential | motivational filler
+ban   | take it to the next level | motivational filler
+watch | the power of | vague; say what it does
+
+# --- Stock AI-sounding phrasing ---
+ban   | delve | stock AI word
+ban   | tapestry | stock AI word
+ban   | a testament to | stock AI phrase
+ban   | in the realm of | stock AI phrase
+ban   | navigate the landscape | stock AI phrase
+watch | it's important to note | filler; just say it
+watch | it's worth noting | filler; just say it
+watch | at the end of the day | filler
+watch | harness the power | stock phrase
+watch | unleash | stock phrase
+
+# --- Sentence patterns (regular expressions) ---
+watch | re:\bnot just\b[^.?!]{0,60}\bbut\b | "not just X but Y" overused construction
+watch | re:\bit'?s not (about )?[^.?!,]{1,40}, it'?s\b | "it's not X, it's Y" overused construction
+watch | re:\?\s+[^.?!]{0,80}\?\s+[^.?!]{0,80}\? | three questions in a row: pick one

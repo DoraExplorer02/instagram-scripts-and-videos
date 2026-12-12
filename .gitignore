@@ -1,0 +1,25 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local backups and personal settings
+.backups/
+.claude/settings.local.json
+
+# third-party clones kept in the project root (re-clone if needed)
+whisper/
+instagram-reel-to-script/
+
+# media
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav

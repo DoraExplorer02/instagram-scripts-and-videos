@@ -1,0 +1,148 @@
+{
+ "method": "16 kHz mono; 40 ms frames, 20 ms hop; F0 by autocorrelation (70-400 Hz, strength>0.45). Background music can contaminate F0 and loudness, so treat numbers as indicative, not exact.",
+ "first_audible_s": 0.12,
+ "first_pitched_voice_s": 0.16,
+ "voice_median_f0_hz": 131.1,
+ "pitch_spread_semitones_sd_overall": 7.26,
+ "pitch_range_semitones_p5_p95": [
+  -6.6,
+  19.3
+ ],
+ "loudness_range_db_p10_p90_when_active": 14.3,
+ "pause_count_ge_0.25s": 11,
+ "pause_count_ge_0.7s": 3,
+ "pauses_per_min": 1.7,
+ "longest_pauses": [
+  [
+   377.5,
+   2.72
+  ],
+  [
+   39.42,
+   1.24
+  ],
+  [
+   40.68,
+   0.8
+  ],
+  [
+   32.96,
+   0.56
+  ],
+  [
+   357.58,
+   0.44
+  ],
+  [
+   102.52,
+   0.42
+  ],
+  [
+   34.66,
+   0.4
+  ],
+  [
+   375.46,
+   0.38
+  ]
+ ],
+ "median_level_in_pauses_db_relative_to_speech": -21.399999618530273,
+ "music_bed_hint": "pauses stay well above silence: something (music/ambience) plays under the voice",
+ "hook_first_10s": {
+  "from_s": 0,
+  "to_s": 10,
+  "median_f0_hz": 137.3,
+  "pitch_spread_semitones_sd": 5.98,
+  "loudness_median_db": -16.4,
+  "loudness_p90_minus_p10_db": 14.2,
+  "pauses_ge_0.25s": 0,
+  "pauses_ge_0.7s": 0
+ },
+ "segments_60s": [
+  {
+   "from_s": 0,
+   "to_s": 60,
+   "median_f0_hz": 136.8,
+   "pitch_spread_semitones_sd": 7.44,
+   "loudness_median_db": -17.3,
+   "loudness_p90_minus_p10_db": 14.7,
+   "pauses_ge_0.25s": 4,
+   "pauses_ge_0.7s": 2
+  },
+  {
+   "from_s": 60,
+   "to_s": 120,
+   "median_f0_hz": 130.1,
+   "pitch_spread_semitones_sd": 6.62,
+   "loudness_median_db": -17.8,
+   "loudness_p90_minus_p10_db": 12.7,
+   "pauses_ge_0.25s": 1,
+   "pauses_ge_0.7s": 0
+  },
+  {
+   "from_s": 120,
+   "to_s": 180,
+   "median_f0_hz": 133.3,
+   "pitch_spread_semitones_sd": 7.25,
+   "loudness_median_db": -17.8,
+   "loudness_p90_minus_p10_db": 13.6,
+   "pauses_ge_0.25s": 0,
+   "pauses_ge_0.7s": 0
+  },
+  {
+   "from_s": 180,
+   "to_s": 240,
+   "median_f0_hz": 128.0,
+   "pitch_spread_semitones_sd": 7.83,
+   "loudness_median_db": -17.6,
+   "loudness_p90_minus_p10_db": 14.5,
+   "pauses_ge_0.25s": 0,
+   "pauses_ge_0.7s": 0
+  },
+  {
+   "from_s": 240,
+   "to_s": 300,
+   "median_f0_hz": 132.2,
+   "pitch_spread_semitones_sd": 7.11,
+   "loudness_median_db": -16.9,
+   "loudness_p90_minus_p10_db": 12.7,
+   "pauses_ge_0.25s": 0,
+   "pauses_ge_0.7s": 0
+  },
+  {
+   "from_s": 300,
+   "to_s": 360,
+   "median_f0_hz": 139.1,
+   "pitch_spread_semitones_sd": 7.32,
+   "loudness_median_db": -18.3,
+   "loudness_p90_minus_p10_db": 15.2,
+   "pauses_ge_0.25s": 1,
+   "pauses_ge_0.7s": 0
+  },
+  {
+   "from_s": 360,
+   "to_s": 380.3,
+   "median_f0_hz": 108.8,
+   "pitch_spread_semitones_sd": 5.55,
+   "loudness_median_db": -19.7,
+   "loudness_p90_minus_p10_db": 19.3,
+   "pauses_ge_0.25s": 5,
+   "pauses_ge_0.7s": 1
+  }
+ ],
+ "words_per_min_per_30s_window": [
+  178,
+  126,
+  208,
+  144,
+  200,
+  192,
+  140,
+  134,
+  196,
+  204,
+  138,
+  202,
+  58
+ ]
+}

@@ -1,0 +1,276 @@
+{
+  "_about": "Routing rules for scripts/retrieve.py. Edit freely; no card needs to change. Matching is keyword-based (word-start match, case-insensitive), no model call.",
+  "required_always_on": [
+    "ETH-01",
+    "ETH-02",
+    "ETH-03",
+    "ETH-04",
+    "ETH-05",
+    "ETH-06"
+  ],
+  "max_cards_default": 8,
+  "tasks": {
+    "strategy": {
+      "stages": [
+        "ideation",
+        "ethics"
+      ],
+      "role": "strategist"
+    },
+    "direction": {
+      "stages": [
+        "ideation",
+        "structure",
+        "ethics"
+      ],
+      "role": "creative director"
+    },
+    "hooks": {
+      "stages": [
+        "hook",
+        "ethics"
+      ],
+      "role": "hook writer"
+    },
+    "script": {
+      "stages": [
+        "structure",
+        "explanation",
+        "delivery",
+        "ending",
+        "ethics"
+      ],
+      "role": "scriptwriter"
+    },
+    "visuals": {
+      "stages": [
+        "visual",
+        "delivery",
+        "explanation"
+      ],
+      "role": "production director"
+    },
+    "critique": {
+      "stages": [
+        "ethics",
+        "hook",
+        "ending",
+        "structure"
+      ],
+      "role": "critic"
+    }
+  },
+  "accounts": {
+    "ai-video": {
+      "profile": "knowledge/accounts/ai-video.md",
+      "default_video_type": "what-if-hypothetical",
+      "preferred_video_types": [
+        "what-if-hypothetical",
+        "story-narrative"
+      ]
+    },
+    "personal-creator": {
+      "profile": "knowledge/accounts/personal-creator.md",
+      "default_video_type": "explainer-how-it-works",
+      "preferred_video_types": [
+        "explainer-how-it-works",
+        "business-case-study",
+        "myth-bust",
+        "data-reveal"
+      ]
+    }
+  },
+  "video_type_keywords": {
+    "what-if-hypothetical": [
+      "what if",
+      "what would happen",
+      "imagine",
+      "hypothetical",
+      "scenario",
+      "if earth",
+      "if the sun",
+      "if humans",
+      "if we"
+    ],
+    "story-narrative": [
+      "story",
+      "how one",
+      "the day",
+      "the man who",
+      "the woman who",
+      "disaster",
+      "mystery",
+      "history of",
+      "journey",
+      "rise and fall",
+      "collapse",
+      "what happened to",
+      "downfall",
+      "the last",
+      "the first"
+    ],
+    "business-case-study": [
+      "startup",
+      "business model",
+      "company",
+      "revenue",
+      "pricing",
+      "founder",
+      "market",
+      "profit",
+      "unit economics",
+      "acquisition",
+      "ipo",
+      "strategy",
+      "case study",
+      "business case",
+      "collapse",
+      "bankruptcy",
+      "bankrupt",
+      "fail",
+      "failure",
+      "decline",
+      "downfall",
+      "rise and fall",
+      "went under",
+      "what happened to",
+      "turnaround",
+      "pivot",
+      "disrupted"
+    ],
+    "myth-bust": [
+      "myth",
+      "misconception",
+      "wrong",
+      "actually",
+      "debunk",
+      "lie",
+      "really true",
+      "is it true",
+      "false",
+      "really invent",
+      "didn't invent",
+      "did not invent",
+      "ignored"
+    ],
+    "news-reaction": [
+      "news",
+      "trending",
+      "breaking",
+      "announced",
+      "announcement",
+      "launch",
+      "this week",
+      "just released",
+      "new model",
+      "latest",
+      "viral event",
+      "recent"
+    ],
+    "data-reveal": [
+      "data",
+      "statistics",
+      "numbers",
+      "chart",
+      "ranking",
+      "how many",
+      "how much",
+      "percent",
+      "scale",
+      "compare",
+      "biggest",
+      "largest"
+    ],
+    "tutorial": [
+      "how to",
+      "tutorial",
+      "step by step",
+      "guide",
+      "build a",
+      "set up",
+      "learn to",
+      "demo"
+    ],
+    "explainer-how-it-works": [
+      "how does",
+      "how do",
+      "how it works",
+      "why does",
+      "why do",
+      "explain",
+      "works",
+      "mechanism",
+      "inside"
+    ]
+  },
+  "topic_area_keywords": {
+    "science": [
+      "physics",
+      "biology",
+      "neuroscience",
+      "brain",
+      "space",
+      "chemistry",
+      "quantum",
+      "cell",
+      "universe",
+      "earth",
+      "climate"
+    ],
+    "ai-tech": [
+      "ai",
+      "artificial intelligence",
+      "model",
+      "chip",
+      "software",
+      "algorithm",
+      "robot",
+      "internet",
+      "computer",
+      "gpt",
+      "llm"
+    ],
+    "engineering": [
+      "bridge",
+      "engine",
+      "battery",
+      "rocket",
+      "circuit",
+      "structure",
+      "machine",
+      "grid",
+      "satellite"
+    ],
+    "business": [
+      "startup",
+      "business",
+      "company",
+      "founder",
+      "revenue",
+      "product",
+      "market"
+    ],
+    "economics": [
+      "economy",
+      "inflation",
+      "price",
+      "tax",
+      "trade",
+      "interest rate",
+      "currency",
+      "gdp",
+      "supply"
+    ]
+  },
+  "_entity_cue": "A capitalised word that is not the first word, together with a why/how-did/what-happened cue, adds one hit to business-case-study and story-narrative (a likely named company, person or event). Used only to avoid defaulting to the account default.",
+  "entity_cue_words": [
+    "why",
+    "how did",
+    "what happened",
+    "what killed",
+    "what went wrong",
+    "the story of",
+    "the rise",
+    "the fall"
+  ]
+}

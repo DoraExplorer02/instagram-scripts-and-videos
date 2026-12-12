@@ -1,0 +1,175 @@
+[0:00] Hi, I'm shooting this intro on a GoPro.
+[0:02] A GoPro Hero 8 to be exact [music]. It came out in late 2019 and reviews have been fairly standard for what it was.
+[0:08] But while researching this episode, one review caught my eye. The headline reads, "Have action cameras finally hit a wall?" This sentiment was 6 years ago now and
+[0:18] it was the first signs as to where GoPro and the market was heading. In June of 2014, GoPro went public and just 4 months later in October 2014, it hit its peak valuation of 12 billion.
+[0:30] Today [music], the company has lost about 98%of that value.
+[0:34] That's quite a story for a company whose name has practically replaced the product category itself.
+[0:39] The corporate collapse of GoPro was just one of those ones that happened in the background while life went on. Over the course of a decade, their sales just kept [music] sliding. But despite the
+[0:48] company becoming a shadow of its former self, there's been some recent interesting developments.
+[0:53] On August 30th, 2026, Bloomberg ran a story that had been sitting in plain sight in an SEC filing for >> 10 days. On Sunday, Bloomberg reported that Mark Fischbach, more commonly known
+[1:04] as Markiplier, had become its largest shareholder. On Tuesday, GoPro announced that it would be pivoting into AI and then, much to Markiplier's delight, the stock surged by about 200%. [music]
+[1:15] >> Mark Fischbach, the famous OG YouTuber that millions know as Markiplier, had surprisingly become GoPro's largest shareholder with an 8.5%stake in the company. Within 1 day, the stock [music]
+[1:26] jumped 46%. Within 2 days, it had more than doubled. Now, the events involving Markiplier have a whole lot of drama of its own, which we'll get to later in the episode. But within days, GoPro had
+[1:38] agreed to be bought out by a private photonics firm for 285 million.
+[1:42] That sounds like a lot of money, but to put that into perspective, a company once valued at 12 billion dollars was just sold for 2.4%of its peak value. In late 2026, circumstances looked dire.
+[1:54] So, what is GoPro's next move? Pushing further into drones would be a fair guess. Although GoPro already has a history with drones, and it's not a happy one.
+[2:03] Its future might actually be something that nobody would have guessed earlier.
+[2:07] Military defense and AI. In this episode [music], we'll take a look at the rise and not so spectacular fall of GoPro, and [music] how it's gearing up for a strange afterlife.
+[2:18] >> You are watching ColdFusionTV.
+[2:23] >> I want to tell you a story [music] about a very small little company that set out to build wrist cameras for surfers.
+[2:34] >> Nicholas Woodman, welcome.
+[2:37] >> I want to tell you the story about this little wrist camera company.
+[2:46] I want to tell you about GoPro.
+[2:49] >> Famously, GoPro was inspired by a surf trip. In 2002, a surfer named Nick Woodman went to Australia and Indonesia.
+[2:57] While surfing on his trip, he got frustrated that he couldn't capture decent footage of himself riding the waves.
+[3:03] While professional surfers had photographers trailing them, everyone else just had memories [music]. Nick just knew there had to be a better way.
+[3:10] GoPro wasn't even Nick's first attempt at a company. It was his third. The one right before it, an online gambling marketing startup called Funbug, raised around $3.9 million,
+[3:20] then went under during the dot-com crash. His investors [music] lost everything.
+[3:25] By his own telling, that event stuck with him. Hold on to that information because I'm going to come back to that later.
+[3:31] To fund GoPro, he took $200,000 from his father, then his mother threw in another 35,000, and strangely, a sewing machine, which Nick did use to stitch his own camera straps by hand.
+[3:43] He and his then girlfriend also raised a few thousand dollars by selling bead and shell necklaces they'd picked up in Bali. [music] They hawked them out of an old Volkswagen bus they nicknamed the
+[3:52] bucket.
+[3:54] The first actual GoPro wasn't even digital. It was a rebranded 35 mm camera [music] bought from a Chinese manufacturer called Hotex for $3.05 a unit. [music] The lens was fixed at 28
+[4:05] mm focus free. It was wrapped in a plastic housing and sold for $30.
+[4:10] The market for a durable action camera was so thin and vacant that their first cameras did $150,000 in sales in the first year. Sales stayed modest for years. GoPro would go digital in 2006,
+[4:23] but the real turning point came in 2009 with the HD Hero. A cheap, reliable high-definition camera.
+[4:30] It landed at exactly the right moment in time because YouTube had just gone mainstream. The camera objectively wasn't very good. Grainy footage, a jelly-like rolling shutter, and mediocre
+[4:41] audio. Although none of that mattered much to the adventure sports types, they just wanted something cheap and durable enough to strap to a helmet without crying if it broke.
+[4:51] Revenue went from about 60 million in 2010 to over 1.5 billion in 2015. It was largely because GoPro footage was practically built to go viral. Every extreme sports clip on YouTube doubled
+[5:03] as a GoPro ad.
+[5:05] In 2012, Felix Baumgartner jumped from the edge of space for Red Bull's Stratos project. He had GoPro strapped to the capsule and his suit. Around 8 million people watched it live on YouTube.
+[5:17] Absolutely monumental numbers for the time. Now for GoPro, they may have helped create a whole bunch of viral videos, but there was a massive problem.
+[5:25] All of this free marketing and the engine behind it, it belonged to their users, to Red Bull, and to YouTube, and GoPro had no control over whether it kept running. But the big investors
+[5:35] didn't seem to care for now. In late 2012, Foxconn, the company that assembles iPhones, paid around $200 million for just 9%of GoPro. The valuation was now 2.25 billion before it
+[5:47] even went public.
+[5:49] And in 2014, the company did go public on the Nasdaq. The ticker was G P R O and it was priced at $24 a share.
+[5:58] The share price rose as high as $33 in early trading that first day [music].
+[6:01] The IPO raised $427 million for the company. That September, GoPro backed up the hype with actual products. It rolled out three new Hero 4 cameras at once.
+[6:12] [music] The Black with double the power of the previous flagship.
+[6:15] The Silver with GoPro's first touch screen [music] and a stripped-down entry-level Hero for the budget crowd.
+[6:22] As per Nick, "The global scale and execution of our Hero 4 launch made this the most successful rollout in GoPro's history." End [music] quote.
+[6:30] At the time, GoPro had 130 sponsored athletes posting Hero 4 footage under a campaign called "Share the Stoke." Some of the athletes involved were surfers like Kelly Slater and skiers like Julia
+[6:42] Mancuso.
+[6:44] Within just 25 days, the campaign reached over 50 million people.
+[6:49] They even shipped a mount called Fetch built specifically so people could strap a GoPro to their dog. And by October, the stock had climbed to $98.47. That was the company's all-time high. Nick
+[7:03] Woodman was briefly the highest-paid CEO in America. His 2014 pay package was worth roughly 285 million, almost all of it in stock.
+[7:13] Not bad for a company that started out selling shell necklaces from a van.
+[7:18] Barely 10 years after that first film camera, GoPro was worth around $12 billion.
+[7:24] But the thing is, investors weren't really valuing $12 billion for a camera company. Cameras alone couldn't justify that number. What they were buying was a story in two parts. First, GoPro would
+[7:36] become a media company. They would turn all of that user footage into content, distributed, and sell ads against it.
+[7:42] And secondly, GoPro would build a software and subscription ecosystem around the camera. Basically, the razor and blades model. Sell the device once, then charge for everything around it
+[7:52] every month. Neither of these businesses existed yet, and there was a bigger problem underneath. People who buy action cameras tend to keep them for years. By the time GoPro went public, a
+[8:02] big chunk of everyone who wanted one had one.
+[8:06] Unfortunately, the good times didn't last. Next, we'll see how GoPro fell from grace and how the company is reinventing itself in an unexpected way.
+[8:14] But first, this part of the episode is sponsored by WhisperFlow. As I prepare these videos, I spend a lot of time researching, messaging people, and working across different apps. And
+[8:23] sometimes, with 100 tabs open and deadlines approaching, I find myself thinking much faster than I can type.
+[8:29] That's why I've been using WhisperFlow.
+[8:31] WhisperFlow is a voice-to-text tool that works across pretty much every app I use. Whether it's Gmail, WhatsApp, Slack, or even just sending a quick message on my phone. Instead of typing
+[8:41] everything out, I can just speak naturally and it turns what I'm saying into clean, formatted text that's ready to send. Hey Matt, thanks for the call earlier. Just wanted to follow up on a
+[8:50] few things. Um first, can you send me the documents we discussed? Second, let's schedule another call for Thursday. Actually, make that Friday afternoon. And third, could you also
+[9:00] share the research links you mentioned?
+[9:02] Let me know if that works for you.
+[9:03] Thanks [music]. And an interesting thing is that it goes beyond transcribing what I say. It can organize the message, format it into a list, and even understand when I change my mind halfway
+[9:12] through a sentence. What surprised me most wasn't necessarily the speed.
+[9:16] Talking has always been faster than typing. It's just how much less editing I have to do afterwards. Most built-in voice tools will capture every pause, every um, and every correction.
+[9:26] WhisperFlow actually cleans those things up, so the result feels much closer to something you'd actually write. Hey Rufus, could you send me the latest Premiere Pro update with the light
+[9:34] applied before then? Make sure to include the photolithography bit.
+[9:38] Thanks.
+[9:39] It also handles names and technical terminology surprisingly well, and you can add words you use regularly to its custom dictionary. For me, the result is pretty simple. I spend less time typing
+[9:48] and correcting things. If you'd like to try WhisperFlow for yourself, it's free to get started. And if you use my link in the description, you also get 1 month of WhisperFlow Pro with unlimited words
+[9:57] at no cost. Thanks to WhisperFlow for supporting ColdFusion. So, where were we? Oh, yes. GoPro was invented as a surface wrist camera. It got really popular, made a bunch of money, and now
+[10:08] we're going to see how the business starts to fall apart.
+[10:17] In July 2015, GoPro launched the Hero 4 Session, a smaller cube-shaped camera at $400.
+[10:24] That was the same price as the existing Hero 4 Silver, which had a bigger camera and more features.
+[10:30] Customers just couldn't see why they'd pay full price for something worse, and consequently, sales stalled. GoPro cut the price to $300 that September, and then to $200, and sales still didn't
+[10:41] recover.
+[10:42] That October, the company missed its own revenue guidance, and the stock dropped 17%in a single day.
+[10:49] GoPro's media company efforts didn't fare any better. They launched an entertainment division and tried licensing [clears throat] user footage to platforms like Roku and Amazon, but
+[10:57] clearing the rights to millions of amateur clips was a legal nightmare, and random clips without any story didn't hold an audience. By late 2016, GoPro reportedly shut down the division.
+[11:09] Then came one of the stranger disasters in GoPro's history. The company launched its first drone, the Karma. Just 16 days later, it recalled every single unit sold, about 2,500 of them.
+[11:21] Some of the drones were losing power mid-flight and literally falling out of the sky. Owners were filming their $799 drones plummeting to the ground.
+[11:30] The GoPro promotional machine was now working in reverse.
+[11:34] It didn't help that DJI unveiled its own foldable drone, the Mavic, within days of GoPro's own drone. The DJI drone was smaller and better equipped. It promptly ran away with the category that GoPro
+[11:46] was supposed to be leading. By early 2018, GoPro had quit drones entirely, and that set the tone for the next several years. Smartphone cameras kept improving. They gained dust and water
+[11:57] resistance. This chipped away at GoPro's original pitch of being the only portable action camera around.
+[12:03] Meanwhile, Chinese competitors like DJI and Insta360 kept eating into the true action camera market.
+[12:10] They were the classic fast followers.
+[12:12] They let GoPro prove that the category existed, then shipped cameras with better battery life, better stabilization, and better software.
+[12:20] By 2022, DJI had overtaken GoPro as the category leader, and it just got worse.
+[12:26] By 2025, DJI accounted for roughly 2/3 of all action camera sales worldwide.
+[12:33] GoPro was starting to run out of options to try. While it floundered, the company started shrinking. Layoff after layoff ensued, and in 2018, Nick Woodman cut his own salary to $1. Just 4 years
+[12:45] earlier, he'd been the highest-paid CEO in America.
+[12:48] That same year, GoPro hired JP Morgan to explore selling itself. Chinese electronics giant Xiaomi was reportedly interested, but no deal ever happened.
+[12:58] Although one bet did pay off eventually.
+[13:01] To the chagrin of customers, GoPro leaned hard into subscriptions, building cloud storage and no-questions-asked camera replacements for about $50 a year. By the early 2020s, that sector
+[13:12] was bringing in over $100 million a year at software margins. It was the razor and blades business that investors had been promised back in 2014. It just arrived years too late. Many of the most
+[13:22] loyal customers had already moved on.
+[13:25] Revenue, which had peaked at about $1.6 billion in 2015, slipped under 1 billion by 2023.
+[13:32] And by 2026, things were genuinely dire.
+[13:35] Revenue fell 26%year-on-year in the first quarter, and the company laid off 23%of its workforce that April.
+[13:42] In June of 2026, GoPro filed something called an 8K. That's a mandatory disclosure to the SEC, the US body that oversees financial markets. [music] In it, GoPro admitted that there was,
+[13:53] quote, substantial doubt about whether the company could keep operating.
+[13:58] [music] The stock, which had briefly traded above $1.70 that May, sank to around 60 cents by the end of August.
+[14:04] Nick [music] personally loaned the company $20 million just to keep the lights on.
+[14:10] This is where Mark Fischbach enters the story.
+[14:17] Markiplier is best known for over a decade of gaming videos and nearly 40 million YouTube subscribers.
+[14:24] Earlier this year, he made a pivot of his own. He self-financed and self-distributed a horror film called Iron Lung. He shot most of the behind-the-scenes footage on GoPro
+[14:33] cameras [music]. The film ended up grossing $50 million at the box office on a budget of just 3 million.
+[14:39] Somewhere along the way, he secretly started buying GoPro stock. By mid-July, he'd built an 8.5%stake in the company.
+[14:46] At the time, it was worth roughly 9 million.
+[14:49] He disclosed it to the SEC on August 20th through something called a schedule 13G filing. That's the passive kind of ownership disclosure. He wasn't trying to take control of the company. He just
+[14:59] thought it was cheap. And for about 10 days, no one noticed. But then Bloomberg happened.
+[15:06] He would later tell Bloomberg that the investment was something he'd been, quote, cooking in the [music] background. And here's Markiplier explaining his thinking.
+[15:12] >> What the market cap said it was is undervalued, simply by the name. They are literally the Kleenex of cameras, um [music] because people will colloquially call an action cam a GoPro,
+[15:24] even if it's not [music] that brand. Uh, so I I just I just assumed from that alone they had value, but I knew that they were up to something. It seems horribly ignorant of me to say that I
+[15:34] accidentally [snorts] got to where I am. Uh, but it there was no intention to get to this point where I have to submit paperwork and say, "I am a blah blah owner of this
+[15:46] company." I'd never done that for any company before. It was just, you know, I I I really believed in it and I was like, "This seems like a good uh investment." >> And then, things got messy. A week or so
+[15:57] before the stake became public, Markiplier posted a glowing review of GoPro's new Mission One ILS. He compared it favorably to the far pricier RED Komodo X.
+[16:06] >> You get an entry point into that world [music]. You can get it for yourself through the link in the description below or with code Markiplier, but you can also have this in your school. I
+[16:15] believe that there is value in this as an educational tool. You can ask your film class or your film club or AV club to consider this as the [music] entry-level cinema camera because it's
+[16:27] built rugged, tough. People are going to drop this, especially if they're learning. People are going to lose >> The video included an affiliate discount code. He never mentioned that he was
+[16:36] about to become the company's largest shareholder.
+[16:39] Tech YouTuber Marques Brownlee called it out saying, "Quote, this is not a line I see crossed very often, but each to their own. End quote." When Markiplier was asked what he thought of Marques
+[16:48] Brownlee's take, he had this to say on Philip DeFranco.
+[16:51] >> So, I asked Mark what his reaction was to that. What's your reaction?
+[16:54] >> I don't know, actually. What is What is the line that's being crossed [music]? I think for me, when I look at it, I believe very much in it and I'm willing to put my money where my mouth is. The
+[17:03] accessibility that opens up [music]. I want more people to make movies. I want more people to make YouTube videos. I want more people to make content that looks really good. Learning [music] to
+[17:12] the build the skills to be YouTubers.
+[17:15] >> When Bloomberg finally picked up the filing, the stock jumped 46%the next day and it kept climbing from there. It added more in after hours trading and by the following morning, it was up well
+[17:26] over 100%from where it started. But before anyone had fully processed what was happening, GoPro announced something bigger. On September 1st, the company signed a definitive merger agreement
+[17:36] with Starman Optical.
+[17:38] Starman is a privately held photonic startup. It makes optical transceivers, the components that convert electrical signals into light for high-speed data transmission.
+[17:49] Under the deal, GoPro shareholders get 285 million in cash or $1.14 a share.
+[17:54] They keep about 10%of the combined company.
+[17:57] GoPro's roughly $92 million in debt gets wiped clean.
+[18:02] Nick Woodman framed it as GoPro turning into {quote} a leading American imaging and optical solutions company {end quote}. The goal, he said, was to address important areas of national
+[18:11] security related to cameras, optics, and AI infrastructure.
+[18:16] Starman, for its part, is pouring $150 million into a New Jersey plant. That's where they're going to build the transceivers to shuttle data between GPUs inside of, you guessed it, AI data
+[18:27] centers.
+[18:28] Some observers have pointed out that this looks a lot less like a merger and more like a takeover. Starman ends up owning roughly 90%of the new company.
+[18:37] Existing shareholders, including Mark Platt, are left holding a fraction of what used to be a scrappy camera company. And that company is now betting its future on defense contracts and yet
+[18:47] more data center hardware.
+[18:49] Structurally, this has a lot in common with what's called a reverse merger. A private company buys its way into an existing public one and in doing so, it goes public without the cost and the
+[18:59] scrutiny of a traditional IPO.
+[19:01] So, why GoPro? Well, underneath the dying hardware business, it still had three things worth having: a stock market listing, a brand name that almost everyone recognizes, and a subscription
+[19:13] business that's generating some cash.
+[19:15] Starman's industry is full of companies that most people have never heard of, while GoPro is a household name.
+[19:22] As for Markiplier, his stake will reportedly gain around $15 million once the deal closes, but he says that he's disappointed with the merger and goes on to say that he hopes that GoPro doesn't
+[19:32] drift too far from its camera roots.
+[19:35] Some people online have raised an eyebrow at the timing, an influencer scooping up a huge stake right before a company-altering merger does look suspicious.
+[19:44] But GoPro had already flagged the possibility of pivoting into defense and aerospace back in June, months before Markiplier's name entered the picture.
+[19:52] We don't know for sure, but it really just could be a case of him spotting a cheap, distressed stock and thought it was about to catch a break, rather than getting a heads-up.
+[20:04] GoPro's saga looks like a strange microcosm of a few trends playing out across the market right now. Firstly, struggling companies throwing AI into the mix to juice their stock prices
+[20:14] [music] isn't anything new. The shoe company Allbirds tried something similar earlier this year. It announced a pivot to, quote, AI compute infrastructure and briefly rebranded itself Newbird AI,
+[20:26] then Smartbird. Its stock spiked, then slid right back down.
+[20:32] Second of all, companies pivoting into defense to catch a new wave of government spending is also increasingly common. And lastly [music], GoPro's slow bleed to Chinese competitors fits a
+[20:42] pattern that's played out across plenty of once-dominant Western hardware brands over the past decade. Look no further than China's BYD and other Chinese car brands. They're taking over every nation
+[20:52] on Earth that isn't the US, because of course they're banned in the US.
+[20:56] There's an irony here, too. After his failed dot-com startup, Nick Woodman didn't want investors to lose their money again, and GoPro spent years running lean, but playing it safe didn't
+[21:06] protect [music] it. The company that grew up afraid of losing other people's money ended up losing 98%of it anyway.
+[21:13] GoPro helped invent an entire category of camera and now it ends up as a minority stake in an optics company making parts for AI servers and defense contractors. Whether that counts as a
+[21:23] rescue or a sad burial probably depends on who you ask. So what do you guys [music] think? Is this a genuine second act for GoPro or is the company simply running out the clock under new
+[21:34] management? Let me know what you guys think in the comments. Anyway, that's about it for me. My name is Degogo and you've been watching ColdFusion and I'll catch you again [music] soon for the
+[21:43] next episode. Cheers guys.
+[21:46] Have a good one.
+[21:53] >> You were watching ColdFusion [music] TV.

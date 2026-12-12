@@ -1,0 +1,23 @@
+{
+ "method": "ffmpeg scene-change score > 0.30 (hard cuts and big visual changes; slow dissolves and continuous animation moves are under-counted)",
+ "duration_s": 380.3,
+ "n_cuts": 2,
+ "cuts_per_min_overall": 0.3,
+ "median_shot_s": 163.26,
+ "mean_shot_s": 126.77,
+ "cuts_first_3s": [],
+ "cuts_first_30s": [],
+ "cuts_per_minute_bucket": [
+  0,
+  0,
+  0,
+  2,
+  0,
+  0,
+  0
+ ],
+ "cut_times": [
+  217.0,
+  217.04
+ ]
+}

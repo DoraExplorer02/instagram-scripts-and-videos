@@ -1,0 +1,155 @@
+{
+  "id": "2gpRaJMjHbc",
+  "title": "Why the Ikea Business Model Wins",
+  "channel": "Wendover Productions",
+  "uploader": "Wendover Productions",
+  "upload_date": "20260825",
+  "duration": 1109,
+  "duration_string": "18:29",
+  "view_count": 1066614,
+  "like_count": 16511,
+  "comment_count": 1000,
+  "webpage_url": "https://www.youtube.com/watch?v=2gpRaJMjHbc",
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "The inconvenience paradox",
+      "end_time": 122
+    },
+    {
+      "start_time": 122,
+      "title": "A global furniture giant",
+      "end_time": 233
+    },
+    {
+      "start_time": 233,
+      "title": "The Billy bookcase formula",
+      "end_time": 361
+    },
+    {
+      "start_time": 361,
+      "title": "Adapting to local markets",
+      "end_time": 540
+    },
+    {
+      "start_time": 540,
+      "title": "Efficiency through flat packing",
+      "end_time": 711
+    },
+    {
+      "start_time": 711,
+      "title": "Navigating modern challenges",
+      "end_time": 755
+    },
+    {
+      "start_time": 755,
+      "title": "The psychology of the experience",
+      "end_time": 984
+    },
+    {
+      "start_time": 984,
+      "title": "Promotional message",
+      "end_time": 1109
+    }
+  ],
+  "description": "Get Nebula using my link for 50% off an annual subscription: https://go.nebula.tv/wendover\nWatch Day Pass: https://nebula.tv/daypass?ref=wendover\n\nYoutube: http://www.YouTube.com/WendoverProductions\nInstagram: http://Instagram.com/sam.from.wendover\nTwitter: http://www.Twitter.com/WendoverPro\nSponsorship Enquiries: wendover@standard.tv\nOther emails: sam@wendover.productions\nReddit: http://Reddit.com/r/WendoverProductions\n\nWriting by Sam Denby, Tristan Purdy, and Christine Benedetti\nEditing by Alexander Williard\nAnimation by Sara Stoltman, Gabriel Ferreras, Austin Glass, and Kate Ermolenkko\nSound by Manni Simon and Dony Bullen\nThumbnail by Simon Buckmaster",
+  "transcript_source": "2gpRaJMjHbc.en-orig.json3",
+  "captions_type": "auto-generated",
+  "storyboard": {
+    "tile_size": "320x180",
+    "grid": "3x3",
+    "grids": [
+      {
+        "file": "storyboard/grid000_0m00s.jpg",
+        "start_s": 0.0,
+        "end_s": 89.1,
+        "tiles": 9,
+        "seconds_per_tile": 9.9
+      },
+      {
+        "file": "storyboard/grid001_1m29s.jpg",
+        "start_s": 89.1,
+        "end_s": 178.2,
+        "tiles": 9,
+        "seconds_per_tile": 9.9
+      },
+      {
+        "file": "storyboard/grid002_2m58s.jpg",
+        "start_s": 178.2,
+        "end_s": 267.3,
+        "tiles": 9,
+        "seconds_per_tile": 9.9
+      },
+      {
+        "file": "storyboard/grid003_4m27s.jpg",
+        "start_s": 267.3,
+        "end_s": 356.5,
+        "tiles": 9,
+        "seconds_per_tile": 9.9
+      },
+      {
+        "file": "storyboard/grid004_5m56s.jpg",
+        "start_s": 356.5,
+        "end_s": 445.6,
+        "tiles": 9,
+        "seconds_per_tile": 9.9
+      },
+      {
+        "file": "storyboard/grid005_7m25s.jpg",
+        "start_s": 445.6,
+        "end_s": 534.7,
+        "tiles": 9,
+        "seconds_per_tile": 9.9
+      },
+      {
+        "file": "storyboard/grid006_8m54s.jpg",
+        "start_s": 534.7,
+        "end_s": 623.8,
+        "tiles": 9,
+        "seconds_per_tile": 9.9
+      },
+      {
+        "file": "storyboard/grid007_10m23s.jpg",
+        "start_s": 623.8,
+        "end_s": 712.9,
+        "tiles": 9,
+        "seconds_per_tile": 9.9
+      },
+      {
+        "file": "storyboard/grid008_11m52s.jpg",
+        "start_s": 712.9,
+        "end_s": 802.0,
+        "tiles": 9,
+        "seconds_per_tile": 9.9
+      },
+      {
+        "file": "storyboard/grid009_13m22s.jpg",
+        "start_s": 802.0,
+        "end_s": 891.2,
+        "tiles": 9,
+        "seconds_per_tile": 9.9
+      },
+      {
+        "file": "storyboard/grid010_14m51s.jpg",
+        "start_s": 891.2,
+        "end_s": 980.3,
+        "tiles": 9,
+        "seconds_per_tile": 9.9
+      },
+      {
+        "file": "storyboard/grid011_16m20s.jpg",
+        "start_s": 980.3,
+        "end_s": 1069.4,
+        "tiles": 9,
+        "seconds_per_tile": 9.9
+      },
+      {
+        "file": "storyboard/grid012_17m49s.jpg",
+        "start_s": 1069.4,
+        "end_s": 1109.0,
+        "tiles": 9,
+        "seconds_per_tile": 4.4
+      }
+    ]
+  }
+}
